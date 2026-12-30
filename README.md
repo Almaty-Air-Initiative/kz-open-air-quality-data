@@ -7,8 +7,8 @@ Open repository of historical air quality datasets collected from multiple monit
 The repository currently includes data for the following cities:
 
 - **Almaty** — historical measurements from Kazhydromet and the Open Sensors network operated by Almaty Air Initiative.
-- **Karaganda** — monthly air quality datasets (coming soon).
-- **Konaev** — monthly air quality datasets (coming soon).
+- **Karaganda** — Kazhydromet measurements (2024 – July 2026) and open sensors (August – December 2026).
+- **Konaev** — one open sensor (since 9 December 2026).
 
 ## Data Sources
 - [Kazhydromet](https://www.kazhydromet.kz/en/ecology/ezhemesyachnyy-informacionnyy-byulleten-o-sostoyanii-okruzhayuschey-sredy) - the national environmental monitoring network of Kazakhstan.
@@ -46,15 +46,17 @@ kz-open-air-quality-data/
 │       └── 2025_data/
 │
 ├── Karaganda_data/
-│   ├── 2025/
-│   │   ├── 2025_01.csv
-│   │   └── ...
+│   ├── Kazhydromet/
+│   │   ├── kgm_2024/
+│   │   ├── kgm_2025/
+│   │   └── kgm_2026/
+│   ├── open_sensors/
+│   │   └── 2026_data/
 │   └── README.md
 │
 ├── Konaev_data/
-│   ├── 2025/
-│   │   ├── 2025_01.csv
-│   │   └── ...
+│   ├── open_sensors/
+│   │   └── 2026_data/
 │   └── README.md
 │
 └── README.md
