@@ -1,16 +1,24 @@
-# Air Quality Datasets (Kazakhstan / Almaty)
+# Air Quality Datasets - Kazakhstan / Almaty
 
 Open repository of historical air quality datasets collected from multiple monitoring networks across Kazakhstan.
 
-The repository currently includes:
+## Data Coverage
+
+The repository currently includes data for the following cities:
+
+- **Almaty** — historical measurements from Kazhydromet and the Open Sensors network operated by Almaty Air Initiative.
+- **Karaganda** — monthly air quality datasets (coming soon).
+- **Konaev** — monthly air quality datasets (coming soon).
+
+## Data Sources
 - [Kazhydromet](https://www.kazhydromet.kz/en/ecology/ezhemesyachnyy-informacionnyy-byulleten-o-sostoyanii-okruzhayuschey-sredy) - the national environmental monitoring network of Kazakhstan.
-- Open sensors - crowdsourced low-cost sensor measurements from the Almaty Air Initiative network.
+- Open sensors - crowdsourced low-cost sensor measurements from the Almaty Air Initiative network and others.
 
 All datasets are distributed in CSV format and are periodically updated as new data becomes available.
 
 ## 📊 Data
 
-Datasets are provided in CSV format and include:
+Depending on the monitoring network and data availability, datasets may include the following pollutants:
 * PM2.5
 * PM10
 * NO₂
@@ -23,36 +31,31 @@ Datasets are provided in CSV format and include:
 ```
 kz-open-air-quality-data/
 │
-├── Kazhydromet/
-│   ├── README.md
-│   ├── kgm_2024/
-│   │   ├── kgm_2024_01.csv
-│   │   ├── ...
-│   │   └── stations.csv
-│   └── kgm_2025/
-│       ├── kgm_2025_01.csv
-│       ├── ...
-│       └── stations.csv
+├── Almaty_data/
+│   ├── Kazhydromet/
+│   │   ├── kgm_2024/
+│   │   └── kgm_2025/
+│   │
+│   └── open_sensors/
+│       ├── 2019.csv
+│       ├── 2020.csv
+│       ├── 2021.csv
+│       ├── 2022.csv
+│       ├── 2023_data/
+│       ├── 2024_data/
+│       └── 2025_data/
 │
-├── open_sensors/
-│   ├── README.md
-│   ├── 2019.csv
-│   ├── 2020.csv
-│   ├── 2021.csv
-│   ├── 2022.csv
-│   ├── 2023_data/
-│   │   ├── AAI_2023_01.csv
-│   │   ├── ...
-│   │   └── AAI_2023_12.csv
-│   ├── 2024_data/
-│   │   ├── AAI_2024_01.csv
-│   │   ├── ...
-│   │   └── AAI_2024_12.csv
-│   └── 2025_data/
-│       ├── AAI_2025_01.csv
-│       ├── ...
-│       ├── AAI_2025_12.csv
-│       └── README.md
+├── Karaganda_data/
+│   ├── 2025/
+│   │   ├── 2025_01.csv
+│   │   └── ...
+│   └── README.md
+│
+├── Konaev_data/
+│   ├── 2025/
+│   │   ├── 2025_01.csv
+│   │   └── ...
+│   └── README.md
 │
 └── README.md
 ```
@@ -63,4 +66,4 @@ kz-open-air-quality-data/
 Explore more:
 
 - 🌐 [Visit Website](https://air.org.kz/en/)  
-- 📊 [Explore Air Quality Data](https://dashboard.air.org.kz/)
+- 📊 [Explore the Live Air Quality Dashboard](https://dashboard.air.org.kz/)
